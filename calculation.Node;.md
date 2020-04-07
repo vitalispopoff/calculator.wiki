@@ -8,11 +8,11 @@ Node is an abstract class to enable a unified declaration for the elements of an
 
 At the same time Node is thought as a single element of an equation tree, therefore it needs an apropriate features, both object- , and class-level.
 
-###mainRoot
+### mainRoot
 
-###localRoot
+### localRoot
 
-###branchLeft, branchRite
+### branchLeft, branchRite
 
-###value
+### value
 
