@@ -1,6 +1,4 @@
-## Package calculation 
-
-Contains interfaces and classes representing single elements of the equation:
+The package contains interfaces and classes representing single elements of the equation:
 
 * numbers
 * arithmetic operations
@@ -46,6 +44,14 @@ List of micro-operations performed by the calculation package objects in respons
 6. calls Memory.reset(), reconstructs mainQueue
 
 ```
-### Structure
+## Structure
 
 ![Structure of calculation package](https://github.com/vitalispopoff/calculator/blob/master/src/main/resources/UML/calculation/calculation.png)
+
+### Typical
+
+### Nodeable
+
+
+
+
