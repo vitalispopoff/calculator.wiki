@@ -50,7 +50,7 @@ List of micro-operations performed by the calculation package objects in respons
 
 ## Typical
 
-## [https://github.com/vitalispopoff/calculator/wiki/calculation.Nodeable](Nodeable)
+## [Nodeable](https://github.com/vitalispopoff/calculator/wiki/calculation.Nodeable)
 
 
 
