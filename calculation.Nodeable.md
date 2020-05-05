@@ -1,4 +1,4 @@
-package [calculation](https://github.com/vitalispopoff/calculator/wiki/Package:-Calculation)
+package [calculation](https://github.com/vitalispopoff/calculator/wiki/Package:-Calculation);
 
 
 ## Nodeable
