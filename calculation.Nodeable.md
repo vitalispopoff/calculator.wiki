@@ -13,12 +13,3 @@ The interface represents a single node in the equation tree i.e. roots and branc
 * brackets.
 
 At the same time Node is thought as a single element of an equation tree, therefore it needs an apropriate features, both object- , and class-level.
-
-### mainRoot
-
-### localRoot
-
-### branchLeft, branchRite
-
-### value
-
