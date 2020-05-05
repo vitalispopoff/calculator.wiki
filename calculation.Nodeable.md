@@ -1,3 +1,6 @@
+package [calculation](https://github.com/vitalispopoff/calculator/wiki/Package:-Calculation)
+
+
 ## Nodeable
 
 The interface represents a single node in the equation tree i.e. roots and branches.
