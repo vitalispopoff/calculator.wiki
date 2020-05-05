@@ -44,13 +44,13 @@ List of micro-operations performed by the calculation package objects in respons
 6. calls Memory.reset(), reconstructs mainQueue
 
 ```
-## Structure
+# Structure
 
 ![Structure of calculation package](https://github.com/vitalispopoff/calculator/blob/master/src/main/resources/UML/calculation/calculation.png)
 
-### Typical
+## Typical
 
-### Nodeable
+## [https://github.com/vitalispopoff/calculator/wiki/calculation.Nodeable](Nodeable)
 
 
 
