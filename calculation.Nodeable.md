@@ -1,6 +1,9 @@
-## Node
+## Nodeable
 
-Node is an abstract class to enable a unified declaration for the elements of an equation sentence, and constrain initialization in accordance to their respective types:
+The interface represents a single node in the equation tree i.e. roots and branches.
+
+### Node
+ abstract class to enable a unified declaration for the elements of an equation sentence, and constrain initialization in accordance to their respective types:
 
 * operands (numbers),
 * arithmetic operations,
