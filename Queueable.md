@@ -17,19 +17,19 @@ The solved queue consists of a single object carring a double val.
 
 ### Reconfiguration to a tree.
 
-1. A queue part consisting a local tree elements
+1. A sub queue consisting a local tree elements.
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
 
-2. ...
+2. The subqueue head is reattached to the 1st queuer's follower.
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
 
-3. ...
+3. The follower attaches its left(branch) to the 1st queuer.
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
 
-4. ...
+4. The follower attaches its rite(branch) to the last queuer (i.e. follower's follower)
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
 
@@ -40,3 +40,7 @@ The solved queue consists of a single object carring a double val.
 6. ...
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
+
+7. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
