@@ -70,6 +70,6 @@ By definition however `6` is not connected to the `+`, so the procedure step #3 
 
 The not-so-nice solution would be a `private cache` keeping a reference to a previous `operator`:
 1. once the queuer is recognized as an `operator':
-2. if it's prioritized it's converted, and the cache is used as a `localHead`
-3. if it is not prioritized or has been just converted, it's saved to the `cache`, and the search continues.
+2. if it's prioritized it gets converted, and the cache is used as a `localHead`
+3. if it is not prioritized it gets saved to the `cache`, and the search continues.
 
