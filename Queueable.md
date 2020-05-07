@@ -52,6 +52,12 @@ A tree is analyzed as local subqueues constisting of 3 consecutive queuers conne
 ![hang in there!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_08_queue.png)
 
 
-9. ...
+9. the `que3.root` is connected to the `que2`.
 
 ![...](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_09_queue.png)
+
+The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
+
+The first local tree to reconstruct is `2 * 3`, and this will result in  `1 + 6 / 4`.
+The next local tree would be then `6 / 4`.
+By definition however `6` is not connected to the `+`, so the procedure step #3 - pointless,  step #2 is impossible assuming that process is based on que2 as a sole reference point.
