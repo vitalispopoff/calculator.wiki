@@ -17,30 +17,36 @@ The solved queue consists of a single object carring a double val.
 
 ### Reconfiguration to a tree.
 
-1. A sub queue consisting a local tree elements.
+A tree is analyzed as local subqueues constisting of 3 consecutive queuers connected with the "local head" : 1st's successor, and the "local tail" which is a 3rd's follower.
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
+1. In the convertToLocalTree process are involved all 5 queuers.
 
-2. The subqueue head is reattached to the 1st queuer's follower.
+![1. starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
+2. The `localHead` is reconnected from `que1` to `que2`.
 
-3. The follower attaches its left(branch) to the 1st queuer.
+![2. behead](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
+3. The `que1.left` is disconnected from the `localHead`.
 
-4. The follower attaches its rite(branch) to the last queuer (i.e. follower's follower)
+![3. behead i say!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
+4. The `que3.left` is diconnected from the `que2`.
 
-5. The subqueue tail is reattached from the last queuer to the follower (i.e. 2nd queuer)
+![leave him be!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
+5. The `que2.rite` is connected to the `que3`.
 
-6. The follower's root is disconnected from the last queuer.
+![gotcha!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
+6. The `localTail is reconnected from `que3` to `que2`.
 
-7. The last queuer connects with the root to the follower. 
+![you're three to go](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
 
-![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
+7. The `que3.root` is disconnected from the `localTail`
+
+![off we go!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
+
+8. 
+
+![...](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_08_queue.png)
