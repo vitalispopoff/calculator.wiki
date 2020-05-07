@@ -19,7 +19,11 @@ The solved queue consists of a single object carring a double val.
 
 A tree is analyzed as local subqueues constisting of 3 consecutive queuers connected with the "local head" : 1st's successor, and the "local tail" which is a 3rd's follower.
 
-1. In the convertToLocalTree process are involved all 5 queuers.
+In the convertToLocalTree process are involved all 5 queuers.
+
+![starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_00_queue.png)
+
+1. ...
 
 ![1. starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
 
