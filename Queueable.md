@@ -17,7 +17,18 @@ The solved queue consists of a single object carring a double val.
 
 ### Reconfiguration to a tree.
 
-A tree is analyzed as local subqueues constisting of 3 consecutive queuers connected with the "local head" : 1st's successor, and the "local tail" which is a 3rd's follower.
+The main assumtion of the algorithm  is to extract and recompose the necessary elements of the queue using a single point of reference.
+
+The equation contains a series of differently prioritized three element operations, which are expressed in roughly the same way : `operand1` `operator` `operand2`.
+As the scheme remains unchanged, and the algorithm basic iteration results in a strictly shaped binary tree, the `operator` becomes a natural born reference point, especially that it's priority is vital to the succession of the queue conversion in general.
+
+The the point of reference (an operator of a proper priority) it - together with its neighbourhood - is considered a subqueue constisting of 3 consecutive actual queuers 
+
+* que1
+* que2
+* que3
+
+connected with the "local head" : que1's successor, and the "local tail" which is a que3's follower.
 
 In the convertToLocalTree process are involved all 5 queuers.
 
@@ -50,20 +61,8 @@ The `que3.root` is disconnected from the `localTail'...
 
 ![catch me if you can](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
 
-7. The `que3.root` is disconnected from the `localTail`
-
-![off we go!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
-
-8. The `que2.root` is disconnected from the `que3`.
-
-![hang in there!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_08_queue.png)
-
-
-9. the `que3.root` is connected to the `que2`.
-
-![...](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_09_queue.png)
-
 The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
+
 
 The first local tree to reconstruct is `2 * 3`, and this will result in  `1 + 6 / 4`.
 The next local tree would be then `6 / 4`.
