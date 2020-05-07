@@ -23,9 +23,9 @@ In the convertToLocalTree process are involved all 5 queuers.
 
 ![starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_00_queue.png)
 
-1. ...
+1. `localHead` is reconnected to the `que2`.
 
-![1. starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
+![1. behead!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
 
 2. The `localHead` is reconnected from `que1` to `que2`.
 
