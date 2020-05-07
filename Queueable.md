@@ -66,7 +66,7 @@ The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1
 
 The first local tree to reconstruct is `2 * 3`, and this will result in  `1 + 6 / 4`.
 The next local tree would be then `6 / 4`.
-By definition however `6` is not connected to the `+`, so the procedure step #3 - pointless,  step #2 is impossible assuming that process is based on que2 as a sole reference point.
+By definition however `6` is not connected to the `+`, so under the preliminary assumption the procedure step #1 is impossible, as there's no reference leading from the `que2` to the `localHaad`.
 
 The not-so-nice solution would be a `private cache` keeping a reference to a previous `operator`:
 1. once the queuer is recognized as an `operator':
