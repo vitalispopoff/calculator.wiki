@@ -23,29 +23,32 @@ In the convertToLocalTree process are involved all 5 queuers.
 
 ![starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_00_queue.png)
 
-1. `localHead` is reconnected to the `que2`.
+1. The `localHead` is reconnected from the `que1` to the `que2`.
 
 ![1. behead!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
 
-2. The `localHead` is reconnected from `que1` to `que2`.
+2. The `localTail` is reconnected from the `que3` to the `que2`.
 
 ![2. behead](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
 
-3. The `que1.left` is disconnected from the `localHead`.
+3. The `que2.rite` is connected to the `que3`.
 
 ![3. behead i say!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
 
-4. The `que3.left` is diconnected from the `que2`.
+4. the `que2.root` is reconnected from the `que3` to the `localTail`.
 
 ![leave him be!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
 
-5. The `que2.rite` is connected to the `que3`.
+5-6. The `que3.root` is reconnected from the `localTail` to the `que2`.
+The step is divided in two to prevent the confusion in graphics...
 
-![gotcha!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
+The `que3.root` is disconnected from the `localTail'...
 
-6. The `localTail is reconnected from `que3` to `que2`.
+![free to go](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
 
-![you're three to go](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
+... and reconnected to the `que2'.
+
+![catch me if you can](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
 
 7. The `que3.root` is disconnected from the `localTail`
 
