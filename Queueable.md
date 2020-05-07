@@ -33,14 +33,14 @@ The solved queue consists of a single object carring a double val.
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
 
-5. ...
+5. The subqueue tail is reattached from the last queuer to the follower (i.e. 2nd queuer)
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
 
-6. ...
+6. The follower's root is disconnected from the last queuer.
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
 
-7. ...
+7. The last queuer connects with the root to the follower. 
 
 ![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
