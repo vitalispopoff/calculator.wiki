@@ -47,6 +47,11 @@ A tree is analyzed as local subqueues constisting of 3 consecutive queuers conne
 
 ![off we go!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_07_queue.png)
 
-8. 
+8. The `que2.root` is disconnected from the `que3`.
 
-![...](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_08_queue.png)
+![hang in there!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_08_queue.png)
+
+
+9. ...
+
+![...](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_09_queue.png)
