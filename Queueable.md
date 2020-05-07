@@ -22,7 +22,7 @@ The main assumtion of the algorithm  is to extract and recompose the necessary e
 The equation contains a series of differently prioritized three element operations, which are expressed in roughly the same way : `operand1` `operator` `operand2`.
 As the scheme remains unchanged, and the algorithm basic iteration results in a strictly shaped binary tree, the `operator` becomes a natural born reference point, especially that it's priority is vital to the succession of the queue conversion in general.
 
-The the point of reference (an operator of a proper priority) it - together with its neighbourhood - is considered a subqueue constisting of 3 consecutive actual queuers 
+The the point of reference (an operator of a proper priority) it - together with its neighborhood - is considered a subqueue constisting of 3 consecutive actual queuers 
 
 * que1
 * que2
