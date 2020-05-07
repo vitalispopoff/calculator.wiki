@@ -16,3 +16,27 @@ The solution is processed at a local tree levels at the time of their constructi
 The solved queue consists of a single object carring a double val.
 
 ### Reconfiguration to a tree.
+
+1. A queue part consisting a local tree elements
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
+
+2. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
+
+3. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
+
+4. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
+
+5. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
+
+6. ...
+
+![queue](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
