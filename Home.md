@@ -4,3 +4,9 @@ This especially if - like in this particular case the whole project is based on 
 ## Methodologies
 
 Even tho this particular project is more about testing the ideas, and learn how not to do things, still it attempts to follow the TDD, and Clean Code principles.
+
+## Architecture
+
+* Interface : [Queueable](https://github.com/vitalispopoff/calculator/wiki/Queueable)
+* Interface : [Parseable](https://github.com/vitalispopoff/calculator/wiki/Parseable)
+
