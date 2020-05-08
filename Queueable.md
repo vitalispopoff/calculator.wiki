@@ -13,8 +13,6 @@ Upon solving the equation the queue is collapsed, as its queuers order ar reorga
 The solution is processed at a local tree levels at the time of their construction, so the solving algorithm could be based on a recursion.
 The solved queue consists of a single object carring a double val.
 
-### Reconfiguration to a tree.
+### [Reconfiguration to a binary tree](https://github.com/vitalispopoff/calculator/wiki/Reconfiguration-to-the-binary-tree).
 
 The main assumtion of the algorithm  is to extract and recompose the necessary elements of the queue using a single point of reference.
-
-[Reconfiguration to a binary tree](https://github.com/vitalispopoff/calculator/wiki/Reconfiguration-to-the-binary-tree)
