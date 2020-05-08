@@ -1,31 +1,6 @@
-A wiki quicky for the calculator project.
+The Calculator is probably the most standard portfolio project You could think of, hence a great example in showing the way the author approaches certain problems. 
+This especially if - like in this particular case the whole project is based on an informed choices and decissions rather, than ready-to-go solutions.
 
-Some freestyle notes rite here.
+## Methodologies
 
-[UTF-16 table](https://unicode-table.com/en/)
-
-0-9     48-57
-
-`.`       46
-
-`∓`       8723
-
-`^`       94
-
-`√`       8730
-
-`*`       42
-
-`/`       47
-
-`+`       43
-
-`-`       45
-
-`=`       61
-
-`ɶ`       630
-
-`C`       67
-
-
+Even tho this particular project is more about testing the ideas, and learn how not to do things, still it attempts to follow the TDD, and Clean Code principles.
