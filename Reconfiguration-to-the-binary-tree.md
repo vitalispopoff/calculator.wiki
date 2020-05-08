@@ -1,4 +1,4 @@
-Nodeable : Node
+[Queueable](https://github.com/vitalispopoff/calculator/wiki/Queueable/_edit) : Node
 ___
 
 The main assumtion of the algorithm  is to extract and recompose the necessary elements of the queue using a single point of reference.
