@@ -1,5 +1,3 @@
-# Queueable
-
 As the equation is being written down by a user, its basic elements are translated into objects and organized in a structured manner.
 
 The interface represents both: the objects, and the structure that contains them.
