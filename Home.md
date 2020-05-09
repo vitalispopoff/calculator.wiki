@@ -1,5 +1,5 @@
 The Calculator is probably the most standard portfolio project You could think of, hence a great example in showing the way the author approaches certain problems. 
-This especially if - like in this particular case the whole project is based on an informed choices and decissions rather, than ready-to-go solutions.
+This might be a good example especially if - like in this particular case - the whole project is based on an informed choices and decissions rather, than ready-to-go solutions found somewhere in the Internet.
 
 ## Methodologies
 
