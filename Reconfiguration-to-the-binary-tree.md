@@ -1,5 +1,7 @@
 [Queueable](https://github.com/vitalispopoff/calculator/wiki/Queueable) : 
 [Node](https://github.com/vitalispopoff/calculator/wiki/Queueable#node)
+
+[code](https://github.com/vitalispopoff/calculator/blob/master/src/main/java/data/Node.java)
 ___
 
 The main assumtion of the algorithm  is to extract and recompose the necessary elements of the queue using a single point of reference.
