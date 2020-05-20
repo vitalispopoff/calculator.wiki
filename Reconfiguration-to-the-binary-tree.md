@@ -9,52 +9,60 @@ As the scheme remains unchanged, and the algorithm basic iteration results in a 
 
 The the point of reference (an operator of a proper priority) it - together with its neighborhood - is considered a subqueue constisting of 3 consecutive actual queuers 
 
-* que1
-* que2
-* que3
+* Q1
+* Q2
+* Q3
 
-connected with the "local head" : que1's successor, and the "local tail" which is a que3's follower.
+connected with a local head `Q0` : que1's successor, and a local tail `QN` which is a que3's follower.
 
 In the convertToLocalTree process are involved all 5 queuers.
 
-![starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_00_queue.png)
+![starters](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/00.png)
 
-1. The `localHead` is reconnected from the `que1` to the `que2`.
+1. The `localHead` is reconnected from the `Q1` to the `Q2`.
 
-![1. behead!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_01_queue.png)
+![1. behead!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/01.png)
 
-2. The `localTail` is reconnected from the `que3` to the `que2`.
+2. Similarly: the `localTail` is reconnected from the `Q3` to the `Q2`.
 
-![2. behead](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_02_queue.png)
+![2. behead](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/02.png)
 
-3. The `que2.rite` is connected to the `que3`.
+3. The `Q2.rite` is connected to the `Q3`.
 
-![3. behead i say!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_03_queue.png)
+![3. behead i say!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/03.png)
 
-4. the `que2.root` is reconnected from the `que3` to the `localTail`.
+4. The `Q2.next` is reconnected from the `Q3` to the `localTail`.
 
-![leave him be!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_04_queue.png)
+![leave him be!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/04.png)
 
-5-6. The `que3.root` is reconnected from the `localTail` to the `que2`.
-The step is divided in two to prevent the confusion in graphics...
+5. The `Q3.next` is disconnect from the `localTail`.
 
-The `que3.root` is disconnected from the `localTail'...
+![Freedom!1](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/05.png)
 
-![free to go](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_05_queue.png)
+6. Similarly The `Q1.prev` is disconnected from the `localHead`.
 
-... and reconnected to the `que2'.
+![Flaaaaaylaaaaaikaneeeeeegooool!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/06.png)
 
-![catch me if you can](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/reorderScheme/static/_06_queue.png)
+7. `Q2.prev` is reconnected from the `Q1` to the `localHead`.
 
-The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
+![almost there](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/07.png)
 
+8. Finally the `Q2.left` is reconnected to the `Q1`.
 
-The first local tree to reconstruct is `2 * 3`, and this will result in  `1 + 6 / 4`.
-The next local tree would be then `6 / 4`.
-By definition however `6` is not connected to the `+`, so under the preliminary assumption the procedure step #1 is impossible, as there's no reference leading from the `que2` to the `localHaad`.
+![done.](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/08.png)
 
-The not-so-nice solution would be a `private cache` keeping a reference to a previous `operator`:
-1. once the queuer is recognized as an `operator':
-2. if it's prioritized it gets converted, and the cache is used as a `localHead`
-3. if it is not prioritized it gets saved to the `cache`, and the search continues.
+Succession of steps in the algorithm should allow limitation to a single point of reference: the `Q1` as the first element of the queue to be included in the local tree.
+
+<i> As the local root keeps the bidirectionality of the queue the paragraph below doesn't apply anymore.
+
+> The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
+>
+> The first local tree to reconstruct is `2 * 3`, and this will result in  `1 + 6 / 4`.
+> The next local tree would be then `6 / 4`.
+> By definition however `6` is not connected to the `+`, so under the preliminary assumption the procedure step #1 is impossible, as there's no reference leading from the `que2` to the `localHead`.
+>
+> The not-so-nice solution would be a `private cache` keeping a reference to a previous `operator`:
+> 1. once the queuer is recognized as an `operator':
+> 2. if it's prioritized it gets converted, and the cache is used as a `localHead`
+> 3. if it is not prioritized it gets saved to the `cache`, and the search continues.
 
