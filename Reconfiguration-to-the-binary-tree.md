@@ -54,7 +54,14 @@ In the convertToLocalTree process are involved all 5 queuers.
 
 Succession of steps in the algorithm should allow limitation to a single point of reference: the `Q1` as the first element of the queue to be included in the local tree.
 
-<i> As the local root keeps the bidirectionality of the queue the paragraph below doesn't apply anymore.
+The implementation has to keep each new tree structure compliant to the queue. This is important in border cases: the leftmost element was the `queue head` in the first place, similarly when the rightmost element of the tree was originally the `queue tail`.
+
+That's why points 1 and 2, have to take into account fact, that
+
+
+
+
+<i> As the local root keeps the bidirectionality of the queue the paragraph marked with `*` doesn't apply anymore</i>
 
 > The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
 >
