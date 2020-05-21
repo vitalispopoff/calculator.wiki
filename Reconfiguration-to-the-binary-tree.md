@@ -24,43 +24,29 @@ In the convertToLocalTree process are involved all 5 queuers.
 
 1. The `localHead` is reconnected from the `Q1` to the `Q2`.
 
-
-
 ![2. behead](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/02.png)
 
 2. Similarly: the `localTail` is reconnected from the `Q3` to the `Q2`.
-
-
 
 ![3. behead i say!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/03.png)
 
 3. The `Q2.rite` is connected to the `Q3`.
 
-
-
 ![leave him be!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/04.png)
 
 4. The `Q2.next` is reconnected from the `Q3` to the `localTail`.
-
-
 
 ![Freedom!1](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/05.png)
 
 5. The `Q3.next` is disconnect from the `localTail`.
 
-
-
 ![Flaaaaaylaaaaaikaneeeeeegooool!](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/06.png)
 
 6. Similarly The `Q1.prev` is disconnected from the `localHead`.
 
-
-
 ![almost there](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/07.png)
 
 7. `Q2.prev` is reconnected from the `Q1` to the `localHead`.
-
-
 
 ![done.](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/convertToLocalTree/static/08.png)
 
@@ -70,8 +56,8 @@ Succession of steps in the algorithm should allow limitation to a single point o
 
 The implementation has to keep each new tree structure compliant to the queue. This is important in border cases: the leftmost element was the `queue head` in the first place, similarly when the rightmost element of the tree was originally the `queue tail`.
 
-That's why points 1 and 2, have to take into account fact, that `Q0`doesn't exist, i.e. `Q1.prev` is `null`, which 
-
+That's why points 1 and 2, have to take into account fact, that `Q0`doesn't exist which prevents it from connecting to the `Q2`. By analogy the if `QN` ain't there, it cannot be connected with `Q2` either.
+These situations call for an update on the queue level : as the `Q1` and `Q3` are removed from the queue, the `queue head` and `queue tail` may need an update to `Q2`. This situation will definitely appear in the very final conversion to the local tree.
 
 
 
