@@ -27,4 +27,3 @@ The solved queue consists of a single object carring a double val.
 ### [Reconfiguration to a binary tree](https://github.com/vitalispopoff/calculator/wiki/Reconfiguration-to-the-binary-tree).
 
 The main assumtion of the algorithm  is to extract and recompose the necessary elements of the queue using a single point of reference.
-
