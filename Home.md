@@ -11,6 +11,8 @@ The general scheme divides classes into packages according to their assumed func
 
 ![architecture](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/architecture.png)
 
+----------
+
 ### `logic`
 
 Package consists of two interfaces.
@@ -21,6 +23,8 @@ Package consists of two interfaces.
 
 [`Parseable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
 provides the functionalities necessary to translate a stream of characters into a `double`-formatted value.
+
+----------
 
 ### `data`
 
@@ -34,6 +38,8 @@ The package contains the interfaces providing the designed implementation of the
 
 Both interfaces are implemented by the [`Node](https://github.com/vitalispopoff/calculator/wiki/Node) class.
 
+----------
+
 ### `interaction`
 
 Connects the inner packages with GUI.
@@ -41,3 +47,9 @@ Connects the inner packages with GUI.
 ![package_interaction](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/interaction/static/interaction.png)
 
 the package provides the contexts of actions to the GUI buttons, and initiates the processes of the `data` package.
+
+----------
+
+### `gui`
+
+Pretty self-explanatory package.
