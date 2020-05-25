@@ -28,9 +28,10 @@ The package contains the interfaces providing the designed implementation of the
 
 ![package_data](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/data/static/data.png)
 
-[`Queueable`](https://github.com/vitalispopoff/calculator/wiki/Queueable)
-sets defines the queue storing the elements of the equation.
+`Queueable` defines the queue storing the elements of the equation.
 
-[`Treeable`]()
+`Treeable` declares functionality of binary tree structures.
+
+Both interfaces are implemented by the [`Node](https://github.com/vitalispopoff/calculator/wiki/Node) class.
 
 
