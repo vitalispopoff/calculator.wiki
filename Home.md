@@ -22,14 +22,15 @@ Package consists of two interfaces.
 [`Parseable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
 provides the functionalities necessary to translate a stream of characters into a `double`-formatted value.
 
+### `data`
 
+The package contains the interfaces providing the designed implementation of the calculator.
 
+![package_data](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/data/static/data.png)
 
+[`Queueable`](https://github.com/vitalispopoff/calculator/wiki/Queueable)
+sets defines the queue storing the elements of the equation.
 
-
-
-
-
-* Interface : [Queueable](https://github.com/vitalispopoff/calculator/wiki/Queueable)
+[`Treeable`]()
 
 
