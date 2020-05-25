@@ -36,7 +36,7 @@ The package contains the interfaces providing the designed implementation of the
 
 `Treeable` declares functionality of binary tree structures.
 
-Both interfaces are implemented by the [`Node](https://github.com/vitalispopoff/calculator/wiki/Node) class.
+Both interfaces are implemented by the [`Node1](https://github.com/vitalispopoff/calculator/wiki/Node) class.
 
 ----------
 
