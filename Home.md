@@ -34,4 +34,10 @@ The package contains the interfaces providing the designed implementation of the
 
 Both interfaces are implemented by the [`Node](https://github.com/vitalispopoff/calculator/wiki/Node) class.
 
+### `interaction`
 
+Connects the inner packages with GUI.
+
+![package_interaction](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/interaction/static/interaction.png)
+
+the package provides the contexts of actions to the GUI buttons, and initiates the processes of the `data` package.
