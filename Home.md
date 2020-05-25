@@ -7,9 +7,11 @@ Even tho this particular project is more about testing the ideas, and learn how 
 
 ## Architecture
 
-The general scheme divides classes into packages according to their assumed function
+The general scheme divides classes into packages according to their assumed function.
 
 ![architecture](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/architecture.png)
+
+### `logic`
 
 
 * Interface : [Queueable](https://github.com/vitalispopoff/calculator/wiki/Queueable)
