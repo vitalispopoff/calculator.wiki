@@ -15,9 +15,10 @@ The general scheme divides classes into packages according to their assumed func
 
 Package consists of two interfaces.
 
-[Parseable](https://github.com/vitalispopoff/calculator/wiki/Parseable)
+[`Parseable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
 provides the functionalities necessary to translate a stream of characters into a `double`-formatted value.
 
+`Solvable`
 
 
 ![package_logic](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/logic/static/logic.png)
