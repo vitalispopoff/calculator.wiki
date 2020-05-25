@@ -21,7 +21,7 @@ Package consists of two interfaces.
 
 `Solvable` represents the only method by definition essential for the calculator.
 
-[`Parseable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
+[`Parsable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
 provides the functionalities necessary to translate a stream of characters into a `double`-formatted value.
 
 ----------
