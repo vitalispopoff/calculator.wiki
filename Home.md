@@ -19,9 +19,9 @@ Package consists of two interfaces.
 
 ![package_logic](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/logic/static/logic.png)
 
-`Solvable` represents the only method by definition essential for the calculator.
+`solvable` represents the only method by definition essential for the calculator.
 
-[`Parsable`](https://github.com/vitalispopoff/calculator/wiki/Parseable)
+[`parsable`](https://github.com/vitalispopoff/calculator/wiki/parsable)
 provides the functionalities necessary to translate a stream of characters into a `double`-formatted value.
 
 ----------
