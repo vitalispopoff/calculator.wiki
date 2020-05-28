@@ -50,6 +50,6 @@ the package provides the contexts of actions to the GUI buttons, and initiates t
 
 ----------
 
-### `gui`
+### [`gui`](https://github.com/vitalispopoff/calculator/wiki/gui)
 
 Pretty self-explanatory package.
