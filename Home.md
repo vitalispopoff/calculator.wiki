@@ -53,3 +53,5 @@ the package provides the contexts of actions to the GUI buttons, and initiates t
 ### [`gui`](https://github.com/vitalispopoff/calculator/wiki/gui)
 
 Pretty self-explanatory package.
+
+![gui scheme](https://github.com/vitalispopoff/calculator/blob/master/src/docs/UML/gui/static/gui.png)
