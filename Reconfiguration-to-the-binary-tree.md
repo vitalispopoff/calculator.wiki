@@ -61,7 +61,7 @@ These situations call for an update on the queue level : as the `Q1` and `Q3` ar
 
 
 
-<i> As the local root keeps the bidirectionality of the queue the paragraph marked with `*` doesn't apply anymore</i>
+<i> As the local root keeps the bidirectionality of the queue the paragraph below doesn't apply anymore.</i>
 
 > The process even tho quite nice, is faulty, and needs further redesign, e.g.: `1 + 2 * 3 / 4`.
 >
