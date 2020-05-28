@@ -1,9 +1,9 @@
+## `gui`
+
+By design the package is the external part of the architecture and combines both input, and output classes.
 
 
-
-A wiki quicky for the calculator project.
-
-Some freestyle notes rite here.
+-------
 
 [UTF-16 table](https://unicode-table.com/en/)
 
